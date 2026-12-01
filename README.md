@@ -56,7 +56,7 @@ not reportable
 
 ## 02 / Patches that landed
 
-As of 26 November 2026, 41 of my PRs have merged, including 34 in repositories
+As of 1 December 2026, 42 of my PRs have merged, including 35 in repositories
 outside my own account. I submit small fixes with reproductions and regression
 tests. A few security-focused examples:
 
