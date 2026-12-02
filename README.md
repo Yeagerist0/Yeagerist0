@@ -56,10 +56,13 @@ not reportable
 
 ## 02 / Patches that landed
 
-As of 1 December 2026, 42 of my PRs have merged, including 35 in repositories
+As of 2 December 2026, 44 of my PRs have merged, including 37 in repositories
 outside my own account. I submit small fixes with reproductions and regression
 tests. A few security-focused examples:
 
+- [ProjectDiscovery httpx: extract CSP domains separated by tabs and line breaks](https://github.com/projectdiscovery/httpx/pull/2793)
+- [Metasploit: continue rlogin credential checks after a failed password](https://github.com/rapid7/metasploit-framework/pull/22077)
+- [Metasploit: validate the final response when checking reference-link redirects](https://github.com/rapid7/metasploit-framework/pull/22088)
 - [Metasploit: accept string-key JSON-RPC responses](https://github.com/rapid7/metasploit-framework/pull/22142)
 - [Metasploit: fix rpcapd service configuration](https://github.com/rapid7/metasploit-framework/pull/22082)
 - [Metasploit: deduplicate Windows application inventory](https://github.com/rapid7/metasploit-framework/pull/22160) and [update Recog to fix a Ruby regex warning](https://github.com/rapid7/metasploit-framework/pull/22167)
