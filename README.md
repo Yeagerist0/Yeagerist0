@@ -83,4 +83,10 @@ repositories outside my own account. A selection:
 
 [Instruction provenance probe](https://github.com/Yeagerist0/instruction-provenance-probe) documents a length confound and a corrected null result. I leave failed hypotheses visible so the next experiment starts from what the evidence actually shows.
 
+## 05 / Kaggle
+
+**Notebooks Expert**, rank 1,001 of 56,860 in Code. 🥉 Bronze medal, [ARC Prize 2026 (ARC-AGI-2)](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2) — team placed 190th of 3,543. ([Profile](https://www.kaggle.com/hitarthjain0))
+
+[ARC-AGI-2 dual-pass pooled](https://github.com/Yeagerist0/arc-agi2-dual-pass-pooled) — the bronze-medal notebook: Qwen3-4B with per-task LoRA test-time training, two independent decoding passes pooled by vote, and a CPU symbolic pre-pass that injects certified leave-one-out solutions ahead of the model's own guesses.
+
 <p align="center"><strong>Go · Python · eBPF · Linux · AWS · Terraform · PyTorch · Burp Suite</strong></p>
