@@ -54,29 +54,32 @@ not reportable
 
 </details>
 
-## 02 / Patches that landed
+## 02 / Security advisories
 
-As of 4 December 2026, 46 of my PRs have merged, including 39 in repositories
-outside my own account. I submit small fixes with reproductions and regression
-tests. A few security-focused examples:
+Two vulnerabilities I reported privately in OWASP Agent Memory Guard, published with finder credit and fixed:
 
-- [ProjectDiscovery httpx: reject malformed response-time filters](https://github.com/projectdiscovery/httpx/pull/2812) and [validate them before scanning](https://github.com/projectdiscovery/httpx/pull/2821)
-- [ProjectDiscovery httpx: extract CSP domains separated by tabs and line breaks](https://github.com/projectdiscovery/httpx/pull/2793)
-- [Metasploit: continue rlogin credential checks after a failed password](https://github.com/rapid7/metasploit-framework/pull/22077)
-- [Metasploit: validate the final response when checking reference-link redirects](https://github.com/rapid7/metasploit-framework/pull/22088)
-- [Metasploit: accept string-key JSON-RPC responses](https://github.com/rapid7/metasploit-framework/pull/22142)
-- [Metasploit: fix rpcapd service configuration](https://github.com/rapid7/metasploit-framework/pull/22082)
-- [Metasploit: deduplicate Windows application inventory](https://github.com/rapid7/metasploit-framework/pull/22160) and [update Recog to fix a Ruby regex warning](https://github.com/rapid7/metasploit-framework/pull/22167)
-- [Metasploit: fix ColdFusion fingerprint handling](https://github.com/rapid7/metasploit-framework/pull/22078) and [reject invalid binary-encoding bytes](https://github.com/rapid7/metasploit-framework/pull/22087)
-- [OWASP WSTG: add SSTI directive-syntax probes](https://github.com/OWASP/wstg/pull/1506)
-- [OWASP Core Rule Set: detect Velocity and FreeMarker directive syntax](https://github.com/coreruleset/coreruleset/pull/4774)
-- [OWASP Agent Memory Guard: emit events for swallowed detector errors](https://github.com/OWASP/www-project-agent-memory-guard/pull/138)
-- [NVIDIA garak: fix detector category loading](https://github.com/NVIDIA/garak/pull/2146)
-- [ProjectDiscovery httpx: avoid retrying absolute favicon URLs as target paths](https://github.com/projectdiscovery/httpx/pull/2681)
+| Advisory | Severity | What failed |
+|---|---|---|
+| [GHSA-fw7x-cwvp-w568](https://github.com/OWASP/www-project-agent-memory-guard/security/advisories/GHSA-fw7x-cwvp-w568) | High · 8.2 | A nesting-depth pad disabled the content detectors |
+| [GHSA-mr6c-q273-8v8h](https://github.com/OWASP/www-project-agent-memory-guard/security/advisories/GHSA-mr6c-q273-8v8h) | Moderate · 4.9 | Glob patterns in `immutable_keys` got no integrity baselines |
 
-[Browse all merged pull requests](https://github.com/pulls?q=is%3Apr+author%3AYeagerist0+is%3Amerged) · [OWASP security advisories](https://github.com/OWASP/www-project-agent-memory-guard/security/advisories?state=published)
+## 03 / Patches that landed
 
-## 03 / Research notes
+As of 5 December 2026, 46 of my pull requests have merged, 39 of them in
+repositories outside my own account. A selection:
+
+| Project | Merged | Examples |
+|---|---|---|
+| **Metasploit** | 22 | [Login scanner stopped after the first wrong password](https://github.com/rapid7/metasploit-framework/pull/22077) · [Redirect check validated the wrong response](https://github.com/rapid7/metasploit-framework/pull/22088) · [String-key JSON-RPC responses rejected](https://github.com/rapid7/metasploit-framework/pull/22142) |
+| **ProjectDiscovery httpx** | 5 | [Malformed response-time filters accepted](https://github.com/projectdiscovery/httpx/pull/2812) · [CSP domains missed across tabs and newlines](https://github.com/projectdiscovery/httpx/pull/2793) · [Absolute favicon URLs retried as paths](https://github.com/projectdiscovery/httpx/pull/2681) |
+| **OWASP Agent Memory Guard** | 4 | [Bounded recursion in content detectors](https://github.com/OWASP/www-project-agent-memory-guard/pull/135) · [Events for swallowed detector errors](https://github.com/OWASP/www-project-agent-memory-guard/pull/138) |
+| **OWASP WSTG and Core Rule Set** | 3 | [SSTI directive-syntax test probes](https://github.com/OWASP/wstg/pull/1506) · [Velocity and FreeMarker detection](https://github.com/coreruleset/coreruleset/pull/4774) |
+| **NVIDIA garak** | 2 | [Detector loaded the wrong category](https://github.com/NVIDIA/garak/pull/2146) · [Config override ignored](https://github.com/NVIDIA/garak/pull/2243) |
+| **TensorFlow** | 1 | [Input validation for `tf.name_scope` in eager mode](https://github.com/tensorflow/tensorflow/pull/128181) |
+
+[Browse all merged pull requests](https://github.com/pulls?q=is%3Apr+author%3AYeagerist0+is%3Amerged)
+
+## 04 / Research notes
 
 [Instruction provenance probe](https://github.com/Yeagerist0/instruction-provenance-probe) documents a length confound and a corrected null result. I leave failed hypotheses visible so the next experiment starts from what the evidence actually shows.
 
