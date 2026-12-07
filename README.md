@@ -65,13 +65,13 @@ Two vulnerabilities I reported privately in OWASP Agent Memory Guard, published 
 
 ## 03 / Patches that landed
 
-As of 5 December 2026, 46 of my pull requests have merged, 39 of them in
+As of 7 December 2026, 50 of my pull requests have merged, 41 of them in
 repositories outside my own account. A selection:
 
 | Project | Merged | Examples |
 |---|---|---|
 | **Metasploit** | 22 | [Login scanner stopped after the first wrong password](https://github.com/rapid7/metasploit-framework/pull/22077) · [Redirect check validated the wrong response](https://github.com/rapid7/metasploit-framework/pull/22088) · [String-key JSON-RPC responses rejected](https://github.com/rapid7/metasploit-framework/pull/22142) |
-| **ProjectDiscovery httpx** | 5 | [Malformed response-time filters accepted](https://github.com/projectdiscovery/httpx/pull/2812) · [CSP domains missed across tabs and newlines](https://github.com/projectdiscovery/httpx/pull/2793) · [Absolute favicon URLs retried as paths](https://github.com/projectdiscovery/httpx/pull/2681) |
+| **ProjectDiscovery httpx and dnsx** | 7 | [Malformed DSL match/filter conditions accepted](https://github.com/projectdiscovery/httpx/pull/2830) · [Out-of-range DNS response codes accepted](https://github.com/projectdiscovery/dnsx/pull/1127) · [CSP domains missed across tabs and newlines](https://github.com/projectdiscovery/httpx/pull/2793) · [Absolute favicon URLs retried as paths](https://github.com/projectdiscovery/httpx/pull/2681) |
 | **OWASP Agent Memory Guard** | 4 | [Bounded recursion in content detectors](https://github.com/OWASP/www-project-agent-memory-guard/pull/135) · [Events for swallowed detector errors](https://github.com/OWASP/www-project-agent-memory-guard/pull/138) |
 | **OWASP WSTG and Core Rule Set** | 3 | [SSTI directive-syntax test probes](https://github.com/OWASP/wstg/pull/1506) · [Velocity and FreeMarker detection](https://github.com/coreruleset/coreruleset/pull/4774) |
 | **NVIDIA garak** | 2 | [Detector loaded the wrong category](https://github.com/NVIDIA/garak/pull/2146) · [Config override ignored](https://github.com/NVIDIA/garak/pull/2243) |
