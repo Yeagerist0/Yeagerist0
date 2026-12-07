@@ -65,7 +65,7 @@ Two vulnerabilities I reported privately in OWASP Agent Memory Guard, published 
 
 ## 03 / Patches that landed
 
-As of 7 December 2026, 50 of my pull requests have merged, 41 of them in
+As of 8 December 2026, 58 of my pull requests have merged, 44 of them in
 repositories outside my own account. A selection:
 
 | Project | Merged | Examples |
