@@ -65,17 +65,19 @@ Two vulnerabilities I reported privately in OWASP Agent Memory Guard, published 
 
 ## 03 / Patches that landed
 
-As of 15 December 2026, 61 of my pull requests have merged, 47 of them in
-repositories outside my own account. A selection:
+As of 17 December 2026, 66 of my pull requests have merged, 52 of them in
+repositories outside my own account. Thirty have merged in Metasploit. A selection:
 
 | Project | Merged | Examples |
 |---|---|---|
-| **Metasploit** | 25 | [Login scanner stopped after the first wrong password](https://github.com/rapid7/metasploit-framework/pull/22077) · [Redirect check validated the wrong response](https://github.com/rapid7/metasploit-framework/pull/22088) · [String-key JSON-RPC responses rejected](https://github.com/rapid7/metasploit-framework/pull/22142) |
+| **Metasploit** | 30 | [Login scanner stopped after the first wrong password](https://github.com/rapid7/metasploit-framework/pull/22077) · [Redirect check validated the wrong response](https://github.com/rapid7/metasploit-framework/pull/22088) · [String-key JSON-RPC responses rejected](https://github.com/rapid7/metasploit-framework/pull/22142) · [RPC job endpoint specs](https://github.com/rapid7/metasploit-framework/pull/22053) · [SNMP module crash fixes](https://github.com/rapid7/metasploit-framework/pull/22239) · [Credential reporting fixes](https://github.com/rapid7/metasploit-framework/pull/22240) |
 | **ProjectDiscovery httpx and dnsx** | 10 | [Malformed DSL match/filter conditions accepted](https://github.com/projectdiscovery/httpx/pull/2830) · [Out-of-range DNS response codes accepted](https://github.com/projectdiscovery/dnsx/pull/1127) · [CSP domains missed across tabs and newlines](https://github.com/projectdiscovery/httpx/pull/2793) · [Absolute favicon URLs retried as paths](https://github.com/projectdiscovery/httpx/pull/2681) |
 | **OWASP Agent Memory Guard** | 4 | [Bounded recursion in content detectors](https://github.com/OWASP/www-project-agent-memory-guard/pull/135) · [Events for swallowed detector errors](https://github.com/OWASP/www-project-agent-memory-guard/pull/138) |
 | **OWASP WSTG and Core Rule Set** | 3 | [SSTI directive-syntax test probes](https://github.com/OWASP/wstg/pull/1506) · [Velocity and FreeMarker detection](https://github.com/coreruleset/coreruleset/pull/4774) |
 | **NVIDIA garak** | 2 | [Detector loaded the wrong category](https://github.com/NVIDIA/garak/pull/2146) · [Config override ignored](https://github.com/NVIDIA/garak/pull/2243) |
 | **TensorFlow** | 1 | [Input validation for `tf.name_scope` in eager mode](https://github.com/tensorflow/tensorflow/pull/128181) |
+
+Current RPC testing contributions: [workspace endpoint specs](https://github.com/rapid7/metasploit-framework/pull/22335) and [module result endpoint specs](https://github.com/rapid7/metasploit-framework/pull/22336) are open with local tests passing and CI green; awaiting maintainer review.
 
 [Browse all merged pull requests](https://github.com/pulls?q=is%3Apr+author%3AYeagerist0+is%3Amerged)
 
