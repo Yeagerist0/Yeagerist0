@@ -1,8 +1,14 @@
 <div align="center">
   <img src="assets/hitarth-noir-v2.gif" alt="Dark security thriller title sequence with surveillance cuts: Hitarth Jain, Security Engineering and AI Security Research" width="100%">
+  <p>
+    <a href="https://github.com/pulls?q=is%3Apr+author%3AYeagerist0+is%3Amerged"><img src="https://img.shields.io/badge/merged_PRs_in_other_projects-52-8b0000?style=for-the-badge&labelColor=0d0d0d" alt="52 merged pull requests in other projects"></a>
+    <a href="https://github.com/pulls?q=is%3Apr+author%3AYeagerist0+is%3Amerged+repo%3Arapid7%2Fmetasploit-framework"><img src="https://img.shields.io/badge/Metasploit-30_merged-8b0000?style=for-the-badge&labelColor=0d0d0d" alt="30 merged in Metasploit"></a>
+    <a href="#02--security-advisories"><img src="https://img.shields.io/badge/security_advisories-2_published-8b0000?style=for-the-badge&labelColor=0d0d0d" alt="2 published security advisories"></a>
+    <a href="https://www.kaggle.com/hitarthjain0"><img src="https://img.shields.io/badge/Kaggle-ARC--AGI--2_bronze-8b0000?style=for-the-badge&labelColor=0d0d0d" alt="ARC-AGI-2 bronze medal"></a>
+  </p>
   <p><strong>I build tools that prove their findings, and experiments that show their limits.</strong></p>
   <p>Bengaluru · CS '27 · Open to security engineering and AI security research internships</p>
-  <p><a href="assets/hitarth-noir-v2.mp4">Play full-motion title sequence</a> · <a href="https://yeagerist0.github.io">Portfolio</a> · <a href="https://www.linkedin.com/in/hitarthjain-security/">LinkedIn</a> · <a href="mailto:jainhitarth963@gmail.com">Email</a></p>
+  <p><a href="https://yeagerist0.github.io">Portfolio</a> · <a href="https://www.linkedin.com/in/hitarthjain-security/">LinkedIn</a> · <a href="mailto:jainhitarth963@gmail.com">Email</a></p>
 </div>
 
 ## 01 / Built and tested
