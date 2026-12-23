@@ -1,8 +1,8 @@
 <div align="center">
   <img src="assets/hitarth-noir-v2.gif" alt="Dark security thriller title sequence with surveillance cuts: Hitarth Jain, Security Engineering and AI Security Research" width="100%">
   <p>
-    <a href="https://github.com/pulls?q=is%3Apr+author%3AYeagerist0+is%3Amerged"><img src="https://img.shields.io/badge/merged_PRs_in_other_projects-52-8b0000?style=for-the-badge&labelColor=0d0d0d" alt="52 merged pull requests in other projects"></a>
-    <a href="https://github.com/pulls?q=is%3Apr+author%3AYeagerist0+is%3Amerged+repo%3Arapid7%2Fmetasploit-framework"><img src="https://img.shields.io/badge/Metasploit-30_merged-8b0000?style=for-the-badge&labelColor=0d0d0d" alt="30 merged in Metasploit"></a>
+    <a href="https://github.com/pulls?q=is%3Apr+author%3AYeagerist0+is%3Amerged"><img src="https://img.shields.io/badge/merged_PRs_in_other_projects-54-8b0000?style=for-the-badge&labelColor=0d0d0d" alt="54 merged pull requests in other projects"></a>
+    <a href="https://github.com/pulls?q=is%3Apr+author%3AYeagerist0+is%3Amerged+repo%3Arapid7%2Fmetasploit-framework"><img src="https://img.shields.io/badge/Metasploit-32_merged-8b0000?style=for-the-badge&labelColor=0d0d0d" alt="32 merged in Metasploit"></a>
     <a href="#02--security-advisories"><img src="https://img.shields.io/badge/security_advisories-2_published-8b0000?style=for-the-badge&labelColor=0d0d0d" alt="2 published security advisories"></a>
     <a href="https://www.kaggle.com/hitarthjain0"><img src="https://img.shields.io/badge/Kaggle-ARC--AGI--2_bronze-8b0000?style=for-the-badge&labelColor=0d0d0d" alt="ARC-AGI-2 bronze medal"></a>
   </p>
@@ -71,15 +71,15 @@ Two vulnerabilities I reported privately in OWASP Agent Memory Guard, published 
 
 ## 03 / Patches that landed
 
-As of 17 December 2026, 66 of my pull requests have merged, 52 of them in
-repositories outside my own account. Thirty have merged in Metasploit. A selection:
+As of 23 December 2026, 54 of my pull requests have merged in other people's
+projects. Thirty-two of them are in Metasploit. A selection:
 
 | Project | Merged | Examples |
 |---|---|---|
-| **Metasploit** | 30 | [Login scanner stopped after the first wrong password](https://github.com/rapid7/metasploit-framework/pull/22077) · [Redirect check validated the wrong response](https://github.com/rapid7/metasploit-framework/pull/22088) · [String-key JSON-RPC responses rejected](https://github.com/rapid7/metasploit-framework/pull/22142) · [RPC job endpoint specs](https://github.com/rapid7/metasploit-framework/pull/22053) · [SNMP module crash fixes](https://github.com/rapid7/metasploit-framework/pull/22239) · [Credential reporting fixes](https://github.com/rapid7/metasploit-framework/pull/22240) |
+| **Metasploit** | 32 | [Login scanner stopped after the first wrong password](https://github.com/rapid7/metasploit-framework/pull/22077) · [Redirect check validated the wrong response](https://github.com/rapid7/metasploit-framework/pull/22088) · [String-key JSON-RPC responses rejected](https://github.com/rapid7/metasploit-framework/pull/22142) · [RPC job endpoint specs](https://github.com/rapid7/metasploit-framework/pull/22053) · [SNMP module crash fixes](https://github.com/rapid7/metasploit-framework/pull/22239) · [Credential reporting fixes](https://github.com/rapid7/metasploit-framework/pull/22240) |
 | **ProjectDiscovery httpx and dnsx** | 10 | [Malformed DSL match/filter conditions accepted](https://github.com/projectdiscovery/httpx/pull/2830) · [Out-of-range DNS response codes accepted](https://github.com/projectdiscovery/dnsx/pull/1127) · [CSP domains missed across tabs and newlines](https://github.com/projectdiscovery/httpx/pull/2793) · [Absolute favicon URLs retried as paths](https://github.com/projectdiscovery/httpx/pull/2681) |
 | **OWASP Agent Memory Guard** | 4 | [Bounded recursion in content detectors](https://github.com/OWASP/www-project-agent-memory-guard/pull/135) · [Events for swallowed detector errors](https://github.com/OWASP/www-project-agent-memory-guard/pull/138) |
-| **OWASP WSTG and Core Rule Set** | 3 | [SSTI directive-syntax test probes](https://github.com/OWASP/wstg/pull/1506) · [Velocity and FreeMarker detection](https://github.com/coreruleset/coreruleset/pull/4774) |
+| **OWASP WSTG and Core Rule Set** | 4 | [SSTI directive-syntax test probes](https://github.com/OWASP/wstg/pull/1506) · [Velocity and FreeMarker detection](https://github.com/coreruleset/coreruleset/pull/4774) |
 | **NVIDIA garak** | 2 | [Detector loaded the wrong category](https://github.com/NVIDIA/garak/pull/2146) · [Config override ignored](https://github.com/NVIDIA/garak/pull/2243) |
 | **TensorFlow** | 1 | [Input validation for `tf.name_scope` in eager mode](https://github.com/tensorflow/tensorflow/pull/128181) |
 
